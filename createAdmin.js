@@ -21,7 +21,7 @@ export const createAdmin = async () => {
       await admin.save();
       console.log("✅ Admin user created successfully");
     } else {
-      console.log("ℹ️ Admin already exists");
+      console.log("ℹAdmin already exists");
     }
   } catch (error) {
     console.error("❌ Error creating admin:", error);
